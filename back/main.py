@@ -15,7 +15,6 @@ import os
 from supabase import create_client
 
 app = Flask(__name__)
-app.config['JWT_SECRET_KEY'] = 'super-secret-key'
 app.config['JWT_ACCESS_TOKEN_EXPIRES'] = timedelta(days=15)
 
 bcrypt = Bcrypt(app)
